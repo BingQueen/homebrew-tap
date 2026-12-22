@@ -1,6 +1,6 @@
 cask "retromac" do
-  version "0.6.1"
-  sha256 "80b34d5ac9deaf65718202c5e1bfcc20959b4c89d84663810eb4a02d6f2bb65a"
+  version "0.6.2"
+  sha256 "a12e77830b3d8e9280f26f7d5b8e783a24df729ed930489144217c4e6e90c7e2"
 
   url "https://github.com/BingQueen/RetroMac/releases/download/v#{version}/RetroMac-#{version}-macOS.dmg",
       verified: "github.com/BingQueen/RetroMac/"
