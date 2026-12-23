@@ -1,6 +1,6 @@
 cask "cartridgebay" do
   version "0.8.0"
-  sha256 "c40ac21ee05ce5ea084e38c115a6bec6b843c391f3d44f701738f01879fa7407"
+  sha256 "cd18388357a5ab666ac36df5bec44a273353481b8b70ef3d4793d7df1d09d277"
 
   url "https://github.com/BingQueen/CartridgeBay/releases/download/v#{version}/CartridgeBay-#{version}-macOS.dmg",
       verified: "github.com/BingQueen/CartridgeBay/"
